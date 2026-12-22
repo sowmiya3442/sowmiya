@@ -1,0 +1,406 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --green: #304b38;
+  --sage: #8b9d7b;
+  --cream: #f6f2e8;
+  --white: #fffefa;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--green);
+  font-family: "DM Sans", sans-serif;
+}
+
+header {
+  height: 85px;
+  padding: 0 9%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--cream);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid #dfe3d8;
+}
+
+.logo {
+  font: 500 27px "Playfair Display", serif;
+  letter-spacing: 2px;
+  color: var(--green);
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--sage);
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--green);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+nav a:hover {
+  color: var(--sage);
+}
+
+#menu {
+  display: none;
+  background: none;
+  border: 0;
+  font-size: 25px;
+  color: var(--green);
+}
+
+.hero {
+  min-height: 680px;
+  padding: 80px 10%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+  position: relative;
+}
+
+.subtitle {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--sage);
+  font-weight: 600;
+}
+
+.hero h1 {
+  font: 400 clamp(45px, 6vw, 75px)/1.2 "Playfair Display", serif;
+  margin: 30px 0;
+}
+
+h1 i, h2 i {
+  color: var(--sage);
+}
+
+.description {
+  font-size: 13px;
+  line-height: 2;
+  color: #829080;
+  max-width: 420px;
+}
+
+.button {
+  display: inline-block;
+  background: var(--green);
+  color: white;
+  padding: 16px 25px;
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  margin-top: 30px;
+  transition: .3s;
+}
+
+.button:hover {
+  background: var(--sage);
+  transform: translateY(-4px);
+}
+
+.hero-picture {
+  position: relative;
+}
+
+.hero-picture img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  border-radius: 50% 50% 3px 3px;
+}
+
+.flower-note {
+  position: absolute;
+  bottom: 20px;
+  left: -35px;
+  background: white;
+  padding: 17px 25px;
+  font: italic 15px "Playfair Display", serif;
+}
+
+.leaf-decoration {
+  position: absolute;
+  right: 5%;
+  top: 20px;
+  font-size: 100px;
+  color: #c8d1bc;
+}
+
+.about {
+  background: var(--white);
+  padding: 110px 10%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 80px;
+}
+
+.about-image img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.about-text h2 {
+  font: 400 48px/1.3 "Playfair Display", serif;
+  margin: 25px 0;
+}
+
+.about-text > p:not(.subtitle) {
+  color: #829080;
+  font-size: 13px;
+  line-height: 2.2;
+  margin-bottom: 20px;
+}
+
+.text-link {
+  font-size: 11px;
+  text-decoration: none;
+  border-bottom: 1px solid var(--sage);
+  padding-bottom: 8px;
+  color: var(--green);
+}
+
+.plants {
+  padding: 110px 10%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.section-title h2 {
+  font: 400 46px "Playfair Display", serif;
+  margin: 20px 0;
+}
+
+.section-title > p:last-child {
+  color: #829080;
+  font-size: 12px;
+}
+
+.plant-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.plant-card {
+  background: var(--white);
+  padding-bottom: 25px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.plant-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: .5s;
+}
+
+.plant-card:hover img {
+  transform: scale(1.05);
+}
+
+.plant-card h3 {
+  font: 24px "Playfair Display", serif;
+  margin: 22px 0 8px;
+}
+
+.plant-card p {
+  font-size: 11px;
+  color: #879486;
+}
+
+.quote {
+  background: #dfe7d8;
+  padding: 110px 20px;
+  text-align: center;
+}
+
+.quote > span {
+  font-size: 40px;
+  color: var(--sage);
+}
+
+.quote h2 {
+  font: 400 45px/1.5 "Playfair Display", serif;
+  margin: 25px;
+}
+
+.quote p {
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: var(--sage);
+}
+
+.gallery {
+  padding: 110px 10%;
+  background: var(--white);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  transition: .5s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(.97);
+}
+
+.contact {
+  padding: 110px 20px;
+  text-align: center;
+}
+
+.contact h2 {
+  font: 400 52px/1.3 "Playfair Display", serif;
+  margin: 25px;
+}
+
+.contact > p:not(.subtitle) {
+  color: #829080;
+  font-size: 13px;
+}
+
+footer {
+  background: var(--green);
+  color: white;
+  padding: 35px 9%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+footer .logo {
+  color: white;
+}
+
+footer p, footer > a:last-child {
+  font-size: 10px;
+  color: #d5ddcf;
+}
+
+footer > a:last-child {
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+@media(max-width: 768px) {
+
+  header {
+    height: 70px;
+  }
+
+  #menu {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: var(--white);
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  nav.active {
+    display: flex;
+  }
+
+  .hero, .about {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 65px 7%;
+    gap: 45px;
+  }
+
+  .hero-picture img {
+    height: 350px;
+  }
+
+  .about {
+    padding: 75px 7%;
+    gap: 40px;
+  }
+
+  .plants, .gallery {
+    padding: 75px 7%;
+  }
+
+  .plant-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .plant-card img {
+    height: 320px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid img {
+    height: 300px;
+  }
+
+  .quote h2 {
+    font-size: 34px;
+  }
+
+  .contact h2 {
+    font-size: 38px;
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
